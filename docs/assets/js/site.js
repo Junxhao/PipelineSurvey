@@ -15,9 +15,10 @@ if (meta) {
   stable.catch(() => readJSON('preview.json').then(release => ({release, preview: true})))
     .then(({release, preview}) => {
       const installer = release.packages.installer;
-      const version = preview ? release.tag + ' 测试预发行' : 'V' + release.version;
+      const test = /-test/.test(release.tag || '');
+      const version = test ? release.tag + ' 测试预发行' : 'V' + release.version;
       meta.textContent = `${version} · ${release.release_date} · ${(installer.size / 1e6).toFixed(2)} MB`;
-      if (preview) {
+      if (test) {
         document.getElementById('gitee').textContent = 'Gitee 下载测试版';
         document.getElementById('github').textContent = 'GitHub 备用下载';
       }
@@ -38,7 +39,7 @@ if (history) {
       const heading = document.createElement('h2');
       const date = document.createElement('time');
       const notes = document.createElement('pre');
-      heading.textContent = release.tag ? release.tag + ' 测试预发行' : 'V' + release.version;
+      heading.textContent = /-test/.test(release.tag || '') ? release.tag + ' 测试预发行' : 'V' + release.version;
       date.dateTime = date.textContent = release.release_date;
       notes.textContent = release.changelog;
       item.append(heading, date, notes);

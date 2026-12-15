@@ -1,16 +1,16 @@
 {
-  "version": "2.0.2",
-  "tag": "v2.0.2-test.1",
-  "release_date": "2026-12-13",
-  "changelog": "本次为 Windows x64 安装包测试预发行，用于验证下载、安装及覆盖升级。该安装包未连接稳定更新源。",
+  "version": "2.0.3",
+  "tag": "v2.0.3",
+  "release_date": "2026-12-15",
+  "changelog": "设置页新增「软件更新」：手动或自动检查正式版本，下载并校验后原位升级。更新清单使用 Ed25519 验签，主备双源自动回退，安装包按字节数与 SHA-256 二次校验。升级沿用原安装目录并继承桌面快捷方式选择；软件运行时会阻止安装，升级完成后自动重启。安装包内嵌使用说明，按 F1 可查阅。",
   "packages": {
     "installer": {
-      "filename": "PipelineSurvey-2.0.2-win-x64-setup.exe",
-      "size": 63422976,
-      "sha256": "b1db0d703129c31c1ae61315447efd9c276347e7587b62dfa30927adaf11f0c7",
+      "filename": "PipelineSurvey-2.0.3-win-x64-setup.exe",
+      "size": 65135616,
+      "sha256": "0AB07A6A93CBA8F10321A3CA37FDE0AD2F4E728C76B4049603CFEAF1C6386917",
       "download_urls": [
-        "https://gitee.com/hui-guan/pipeline-survey/releases/download/v2.0.2-test.1/PipelineSurvey-2.0.2-win-x64-setup.exe",
-        "https://github.com/Junxhao/PipelineSurvey/releases/download/v2.0.2-test.1/PipelineSurvey-2.0.2-win-x64-setup.exe"
+        "https://gitee.com/hui-guan/pipeline-survey/releases/download/v2.0.3/PipelineSurvey-2.0.3-win-x64-setup.exe",
+        "https://github.com/Junxhao/PipelineSurvey/releases/download/v2.0.3/PipelineSurvey-2.0.3-win-x64-setup.exe"
       ]
     }
   }
